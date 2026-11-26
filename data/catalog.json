@@ -1,0 +1,2065 @@
+[
+ {
+  "slug": "toy-story",
+  "name": "Toy Story",
+  "kind": "movie",
+  "runtime_minutes": 81,
+  "runtime_label": "81 min",
+  "genres": [
+   "animation",
+   "adventure",
+   "comedy"
+  ],
+  "imdb": 8.3,
+  "fans": 92,
+  "age_rating": "All",
+  "moods": [
+   "laugh",
+   "cozy",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "What do your toys get up to when you leave the room? Woody and Buzz answer that.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "stand-by-me-doraemon",
+  "name": "Stand By Me Doraemon",
+  "kind": "movie",
+  "runtime_minutes": 95,
+  "runtime_label": "95 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "comedy"
+  ],
+  "imdb": 7.6,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "cry",
+   "laugh"
+  ],
+  "pace": "medium",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "Doraemon and Nobita in 3D – gadgets, friendship and a sweet ending that makes parents cry too.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "stand-by-me-doraemon-2",
+  "name": "Stand By Me Doraemon 2",
+  "kind": "movie",
+  "runtime_minutes": 96,
+  "runtime_label": "96 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "comedy"
+  ],
+  "imdb": 7.3,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "Nobita time-travels to meet his grandma – gentle, gadget-filled and very warm.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "bluey",
+  "name": "Bluey",
+  "kind": "series",
+  "runtime_minutes": 8,
+  "runtime_label": "8 min episodes",
+  "genres": [
+   "animation",
+   "comedy",
+   "family"
+  ],
+  "imdb": 9.3,
+  "fans": 96,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "laugh",
+   "cry"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "A puppy family inventing games – 8-minute episodes that grown-ups secretly love more than kids.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "frozen",
+  "name": "Frozen",
+  "kind": "movie",
+  "runtime_minutes": 102,
+  "runtime_label": "102 min",
+  "genres": [
+   "animation",
+   "music",
+   "fantasy"
+  ],
+  "imdb": 7.4,
+  "fans": 85,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "Two sisters, ice magic, and a snowman who steals every scene.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "encanto",
+  "name": "Encanto",
+  "kind": "movie",
+  "runtime_minutes": 102,
+  "runtime_label": "102 min",
+  "genres": [
+   "animation",
+   "music",
+   "fantasy",
+   "family"
+  ],
+  "imdb": 7.2,
+  "fans": 93,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "cry",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A magical family where everyone has a gift – except Mirabel. Catchy songs guaranteed.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "inside-out-2",
+  "name": "Inside Out 2",
+  "kind": "movie",
+  "runtime_minutes": 96,
+  "runtime_label": "96 min",
+  "genres": [
+   "animation",
+   "comedy",
+   "family"
+  ],
+  "imdb": 7.6,
+  "fans": 96,
+  "age_rating": "All",
+  "moods": [
+   "laugh",
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "Riley turns 13 and Anxiety moves into her head – every teen will feel seen.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "up",
+  "name": "Up",
+  "kind": "movie",
+  "runtime_minutes": 96,
+  "runtime_label": "96 min",
+  "genres": [
+   "animation",
+   "adventure",
+   "comedy"
+  ],
+  "imdb": 8.3,
+  "fans": 90,
+  "age_rating": "All",
+  "moods": [
+   "cry",
+   "laugh",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A grumpy grandpa ties balloons to his house and flies away – with a stowaway scout.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "my-neighbor-totoro",
+  "name": "My Neighbor Totoro",
+  "kind": "movie",
+  "runtime_minutes": 86,
+  "runtime_label": "86 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "family"
+  ],
+  "imdb": 8.1,
+  "fans": 94,
+  "age_rating": "All",
+  "moods": [
+   "cozy"
+  ],
+  "pace": "slow",
+  "language": "Japanese",
+  "vibe": "Two sisters befriend a giant fluffy forest spirit – the ultimate blanket movie.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "paddington-2",
+  "name": "Paddington 2",
+  "kind": "movie",
+  "runtime_minutes": 103,
+  "runtime_label": "103 min",
+  "genres": [
+   "comedy",
+   "family",
+   "adventure"
+  ],
+  "imdb": 7.8,
+  "fans": 89,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "laugh"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "The politest bear alive ends up in jail – and turns it into the nicest place ever.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "miraculous-tales-of-ladybug-cat-noir",
+  "name": "Miraculous: Tales of Ladybug & Cat Noir",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "animation",
+   "superhero",
+   "romance"
+  ],
+  "imdb": 7.6,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "hyped",
+   "cozy"
+  ],
+  "pace": "fast",
+  "language": "English (French dub)",
+  "vibe": "A Paris schoolgirl is secretly the superhero Ladybug – and has a crush on her partner without knowing it.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "peppa-pig",
+  "name": "Peppa Pig",
+  "kind": "series",
+  "runtime_minutes": 5,
+  "runtime_label": "5 min episodes",
+  "genres": [
+   "animation",
+   "comedy",
+   "family"
+  ],
+  "imdb": 6.2,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "laugh",
+   "cozy"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "A cheeky little pig, muddy puddles and very short, very silly episodes – perfect for under-fives.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "lilo-stitch",
+  "name": "Lilo & Stitch",
+  "kind": "movie",
+  "runtime_minutes": 85,
+  "runtime_label": "85 min",
+  "genres": [
+   "animation",
+   "comedy",
+   "family",
+   "sci-fi"
+  ],
+  "imdb": 7.3,
+  "fans": 81,
+  "age_rating": "All",
+  "moods": [
+   "laugh",
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A lonely girl adopts a 'dog' that is actually a chaotic little alien – ohana means family.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "kiki-s-delivery-service",
+  "name": "Kiki's Delivery Service",
+  "kind": "movie",
+  "runtime_minutes": 103,
+  "runtime_label": "103 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "family"
+  ],
+  "imdb": 7.8,
+  "fans": 91,
+  "age_rating": "All",
+  "moods": [
+   "cozy"
+  ],
+  "pace": "slow",
+  "language": "Japanese",
+  "vibe": "A 13-year-old witch moves to a seaside town and starts a flying delivery service – pure comfort.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "hilda",
+  "name": "Hilda",
+  "kind": "series",
+  "runtime_minutes": 24,
+  "runtime_label": "24 min episodes",
+  "genres": [
+   "animation",
+   "fantasy",
+   "adventure"
+  ],
+  "imdb": 8.3,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "A blue-haired girl explores a world of trolls, giants and elves with her deer-fox.",
+  "section": "family",
+  "section_label": "Kids & family"
+ },
+ {
+  "slug": "toy-story-3",
+  "name": "Toy Story 3",
+  "kind": "movie",
+  "runtime_minutes": 103,
+  "runtime_label": "103 min",
+  "genres": [
+   "animation",
+   "adventure",
+   "comedy"
+  ],
+  "imdb": 8.3,
+  "fans": 90,
+  "age_rating": "7+",
+  "moods": [
+   "cry",
+   "laugh",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "The toys face growing up – funny, then it gets you right in the heart.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "crayon-shin-chan-series",
+  "name": "Crayon Shin-chan (series)",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "animation",
+   "comedy"
+  ],
+  "imdb": 7.9,
+  "fans": null,
+  "age_rating": "7+",
+  "moods": [
+   "laugh"
+  ],
+  "pace": "fast",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "The cheekiest five-year-old ever – pure silly laughs in 20 minutes.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "kpop-demon-hunters",
+  "name": "KPop Demon Hunters",
+  "kind": "movie",
+  "runtime_minutes": 96,
+  "runtime_label": "96 min",
+  "genres": [
+   "animation",
+   "music",
+   "fantasy",
+   "action"
+  ],
+  "imdb": 8.0,
+  "fans": 94,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "A K-pop girl group who secretly fight demons – the songs will be stuck in your head for weeks.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "moana",
+  "name": "Moana",
+  "kind": "movie",
+  "runtime_minutes": 107,
+  "runtime_label": "107 min",
+  "genres": [
+   "animation",
+   "music",
+   "adventure"
+  ],
+  "imdb": 7.6,
+  "fans": 89,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A brave girl sails the ocean with a show-off demigod – big songs, bigger waves.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "coco",
+  "name": "Coco",
+  "kind": "movie",
+  "runtime_minutes": 105,
+  "runtime_label": "105 min",
+  "genres": [
+   "animation",
+   "music",
+   "family",
+   "fantasy"
+  ],
+  "imdb": 8.4,
+  "fans": 94,
+  "age_rating": "7+",
+  "moods": [
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A boy who loves music slips into the colourful Land of the Dead – keep tissues ready.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "zootopia",
+  "name": "Zootopia",
+  "kind": "movie",
+  "runtime_minutes": 108,
+  "runtime_label": "108 min",
+  "genres": [
+   "animation",
+   "comedy",
+   "mystery"
+  ],
+  "imdb": 8.0,
+  "fans": 92,
+  "age_rating": "7+",
+  "moods": [
+   "laugh",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A bunny cop and a sly fox crack a case in a city of animals.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "the-wild-robot",
+  "name": "The Wild Robot",
+  "kind": "movie",
+  "runtime_minutes": 102,
+  "runtime_label": "102 min",
+  "genres": [
+   "animation",
+   "adventure",
+   "family"
+  ],
+  "imdb": 8.2,
+  "fans": 98,
+  "age_rating": "7+",
+  "moods": [
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A robot stranded on an island learns to be a mom to a baby goose. Beautiful and emotional.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "spider-man-into-the-spider-verse",
+  "name": "Spider-Man: Into the Spider-Verse",
+  "kind": "movie",
+  "runtime_minutes": 117,
+  "runtime_label": "117 min",
+  "genres": [
+   "animation",
+   "action",
+   "superhero"
+  ],
+  "imdb": 8.4,
+  "fans": 93,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Miles Morales meets Spider-people from other worlds – looks like a comic book came alive.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "kung-fu-panda",
+  "name": "Kung Fu Panda",
+  "kind": "movie",
+  "runtime_minutes": 92,
+  "runtime_label": "92 min",
+  "genres": [
+   "animation",
+   "action",
+   "comedy"
+  ],
+  "imdb": 7.6,
+  "fans": 87,
+  "age_rating": "7+",
+  "moods": [
+   "laugh",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "A noodle-loving panda becomes a kung fu legend – big laughs and great fights.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "the-mitchells-vs-the-machines",
+  "name": "The Mitchells vs. the Machines",
+  "kind": "movie",
+  "runtime_minutes": 113,
+  "runtime_label": "113 min",
+  "genres": [
+   "animation",
+   "comedy",
+   "sci-fi"
+  ],
+  "imdb": 7.6,
+  "fans": 91,
+  "age_rating": "7+",
+  "moods": [
+   "laugh",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "A chaotic family road trip during a robot apocalypse – very internet, very funny.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "pok-mon-series",
+  "name": "Pokémon (series)",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "animation",
+   "adventure",
+   "action"
+  ],
+  "imdb": 7.5,
+  "fans": null,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh"
+  ],
+  "pace": "fast",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "Ash and Pikachu travel the world catching and battling Pokémon – gotta watch 'em all.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "how-to-train-your-dragon",
+  "name": "How to Train Your Dragon",
+  "kind": "movie",
+  "runtime_minutes": 98,
+  "runtime_label": "98 min",
+  "genres": [
+   "animation",
+   "adventure",
+   "fantasy",
+   "action"
+  ],
+  "imdb": 8.1,
+  "fans": 91,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "A Viking kid secretly befriends the most dangerous dragon of all – the flying scenes are amazing.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "shrek",
+  "name": "Shrek",
+  "kind": "movie",
+  "runtime_minutes": 90,
+  "runtime_label": "90 min",
+  "genres": [
+   "animation",
+   "comedy",
+   "fantasy"
+  ],
+  "imdb": 7.9,
+  "fans": 90,
+  "age_rating": "7+",
+  "moods": [
+   "laugh"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A grumpy ogre, a talking donkey and a princess who is not what she seems – fairy tales, roasted.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "puss-in-boots-the-last-wish",
+  "name": "Puss in Boots: The Last Wish",
+  "kind": "movie",
+  "runtime_minutes": 102,
+  "runtime_label": "102 min",
+  "genres": [
+   "animation",
+   "action",
+   "comedy",
+   "adventure"
+  ],
+  "imdb": 7.8,
+  "fans": 94,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "The legendary cat is down to his last life – stylish fights and surprisingly deep.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "eega",
+  "name": "Eega",
+  "kind": "movie",
+  "runtime_minutes": 134,
+  "runtime_label": "134 min",
+  "genres": [
+   "fantasy",
+   "comedy",
+   "action"
+  ],
+  "imdb": 7.7,
+  "fans": null,
+  "age_rating": "7+",
+  "moods": [
+   "laugh",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "A guy is reborn as a housefly and takes revenge on the villain – crazy, funny and kids go nuts for it.",
+  "section": "kids",
+  "section_label": "Gen Alpha picks"
+ },
+ {
+  "slug": "3-idiots",
+  "name": "3 Idiots",
+  "kind": "movie",
+  "runtime_minutes": 170,
+  "runtime_label": "170 min",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "imdb": 8.4,
+  "fans": 95,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "Hindi",
+  "vibe": "Three engineering friends versus a strict college system – laugh, cry, repeat.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "zindagi-na-milegi-dobara",
+  "name": "Zindagi Na Milegi Dobara",
+  "kind": "movie",
+  "runtime_minutes": 155,
+  "runtime_label": "155 min",
+  "genres": [
+   "comedy",
+   "drama",
+   "adventure"
+  ],
+  "imdb": 8.2,
+  "fans": 92,
+  "age_rating": "13+",
+  "moods": [
+   "cozy",
+   "laugh",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "Hindi",
+  "vibe": "Three friends, one road trip across Spain – instant 'let's plan a trip' energy.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "taare-zameen-par",
+  "name": "Taare Zameen Par",
+  "kind": "movie",
+  "runtime_minutes": 165,
+  "runtime_label": "165 min",
+  "genres": [
+   "drama",
+   "family"
+  ],
+  "imdb": 8.3,
+  "fans": 94,
+  "age_rating": "All",
+  "moods": [
+   "cry",
+   "cozy"
+  ],
+  "pace": "slow",
+  "language": "Hindi",
+  "vibe": "A kid everyone calls lazy finally meets a teacher who sees him – very emotional, very family.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "rrr",
+  "name": "RRR",
+  "kind": "movie",
+  "runtime_minutes": 187,
+  "runtime_label": "187 min",
+  "genres": [
+   "action",
+   "drama"
+  ],
+  "imdb": 7.8,
+  "fans": 94,
+  "age_rating": "16+",
+  "moods": [
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "Two revolutionaries, one bromance, action scenes that ignore physics – and Naatu Naatu.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "panchayat",
+  "name": "Panchayat",
+  "kind": "series",
+  "runtime_minutes": 32,
+  "runtime_label": "32 min episodes",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "imdb": 9.0,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "laugh"
+  ],
+  "pace": "slow",
+  "language": "Hindi",
+  "vibe": "A city guy stuck with a village government job – gentle, funny, super comforting.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "kota-factory",
+  "name": "Kota Factory",
+  "kind": "series",
+  "runtime_minutes": 40,
+  "runtime_label": "40 min episodes",
+  "genres": [
+   "drama",
+   "comedy"
+  ],
+  "imdb": 9.0,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "cozy",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "Hindi",
+  "vibe": "Students grinding for IIT in Kota, with one legendary teacher – painfully relatable.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "laapataa-ladies",
+  "name": "Laapataa Ladies",
+  "kind": "movie",
+  "runtime_minutes": 122,
+  "runtime_label": "122 min",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "imdb": 8.4,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "laugh",
+   "cozy",
+   "cry"
+  ],
+  "pace": "medium",
+  "language": "Hindi",
+  "vibe": "Two brides get swapped on a train – funny, sweet and surprisingly powerful.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "baahubali-the-beginning",
+  "name": "Baahubali: The Beginning",
+  "kind": "movie",
+  "runtime_minutes": 159,
+  "runtime_label": "159 min",
+  "genres": [
+   "action",
+   "fantasy",
+   "adventure"
+  ],
+  "imdb": 8.0,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "A warrior prince's epic story – giant battles, a waterfall climb, and the most famous cliffhanger in Indian cinema.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "baahubali-2-the-conclusion",
+  "name": "Baahubali 2: The Conclusion",
+  "kind": "movie",
+  "runtime_minutes": 167,
+  "runtime_label": "167 min",
+  "genres": [
+   "action",
+   "fantasy",
+   "drama"
+  ],
+  "imdb": 8.2,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "The answer to why Kattappa did it – bigger battles, bigger drama.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "sita-ramam",
+  "name": "Sita Ramam",
+  "kind": "movie",
+  "runtime_minutes": 163,
+  "runtime_label": "163 min",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "imdb": 8.5,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "A letter from 1965 starts a hunt for a soldier's lost love story – gorgeous and heartbreaking.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "jersey",
+  "name": "Jersey",
+  "kind": "movie",
+  "runtime_minutes": 157,
+  "runtime_label": "157 min",
+  "genres": [
+   "drama",
+   "sports"
+  ],
+  "imdb": 8.5,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "cry",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "Telugu",
+  "vibe": "A failed cricketer in his thirties makes a comeback, all for his little son.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "hi-nanna",
+  "name": "Hi Nanna",
+  "kind": "movie",
+  "runtime_minutes": 155,
+  "runtime_label": "155 min",
+  "genres": [
+   "drama",
+   "romance",
+   "family"
+  ],
+  "imdb": 8.2,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "cry",
+   "cozy"
+  ],
+  "pace": "slow",
+  "language": "Telugu (Hindi dub)",
+  "vibe": "A single dad, his little daughter and a stranger who changes everything – a total tear-jerker.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "90-s-a-middle-class-biopic",
+  "name": "#90's – A Middle Class Biopic",
+  "kind": "series",
+  "runtime_minutes": 30,
+  "runtime_label": "30 min episodes",
+  "genres": [
+   "comedy",
+   "drama",
+   "family"
+  ],
+  "imdb": 9.0,
+  "fans": null,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "laugh"
+  ],
+  "pace": "medium",
+  "language": "Telugu",
+  "vibe": "A middle-class Telugu family in the nineties – maths tuition, strict dad, pure nostalgia.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "12th-fail",
+  "name": "12th Fail",
+  "kind": "movie",
+  "runtime_minutes": 147,
+  "runtime_label": "147 min",
+  "genres": [
+   "drama"
+  ],
+  "imdb": 8.8,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "cry",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "Hindi",
+  "vibe": "A village boy who failed class twelve fights his way to becoming an IPS officer – instant motivation.",
+  "section": "desi",
+  "section_label": "Telugu & Hindi"
+ },
+ {
+  "slug": "spirited-away",
+  "name": "Spirited Away",
+  "kind": "movie",
+  "runtime_minutes": 125,
+  "runtime_label": "125 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "adventure"
+  ],
+  "imdb": 8.6,
+  "fans": 96,
+  "age_rating": "7+",
+  "moods": [
+   "mind_blown",
+   "cozy"
+  ],
+  "pace": "slow",
+  "language": "Japanese",
+  "vibe": "A girl gets trapped in a bathhouse for spirits – strange, magical and unforgettable.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "squid-game",
+  "name": "Squid Game",
+  "kind": "series",
+  "runtime_minutes": 55,
+  "runtime_label": "55 min episodes",
+  "genres": [
+   "thriller",
+   "drama"
+  ],
+  "imdb": 8.0,
+  "fans": 83,
+  "age_rating": "18+",
+  "moods": [
+   "hyped",
+   "scared",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Korean (Hindi dub)",
+  "vibe": "Broke players compete in deadly kids' games for a huge prize – impossible to stop watching.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "crash-landing-on-you",
+  "name": "Crash Landing on You",
+  "kind": "series",
+  "runtime_minutes": 75,
+  "runtime_label": "75 min episodes",
+  "genres": [
+   "romance",
+   "comedy",
+   "drama"
+  ],
+  "imdb": 8.7,
+  "fans": 95,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "cry",
+   "laugh"
+  ],
+  "pace": "slow",
+  "language": "Korean",
+  "vibe": "A rich heiress paraglides into North Korea and falls for a soldier – the K-drama gateway.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "business-proposal",
+  "name": "Business Proposal",
+  "kind": "series",
+  "runtime_minutes": 60,
+  "runtime_label": "60 min episodes",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "imdb": 8.1,
+  "fans": 93,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "laugh",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "Korean",
+  "vibe": "She goes on a blind date pretending to be someone else – and it's her new boss. Chaos.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "queen-of-tears",
+  "name": "Queen of Tears",
+  "kind": "series",
+  "runtime_minutes": 80,
+  "runtime_label": "80 min episodes",
+  "genres": [
+   "romance",
+   "drama",
+   "comedy"
+  ],
+  "imdb": 8.2,
+  "fans": 92,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "Korean",
+  "vibe": "A married couple on the edge of divorce falls in love all over again – bring tissues.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "jujutsu-kaisen",
+  "name": "Jujutsu Kaisen",
+  "kind": "series",
+  "runtime_minutes": 24,
+  "runtime_label": "24 min episodes",
+  "genres": [
+   "anime",
+   "action",
+   "fantasy"
+  ],
+  "imdb": 8.5,
+  "fans": 96,
+  "age_rating": "16+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "A teen swallows a cursed finger and joins sorcerer school – some of the best fight scenes in anime.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "demon-slayer",
+  "name": "Demon Slayer",
+  "kind": "series",
+  "runtime_minutes": 24,
+  "runtime_label": "24 min episodes",
+  "genres": [
+   "anime",
+   "action",
+   "fantasy"
+  ],
+  "imdb": 8.6,
+  "fans": 97,
+  "age_rating": "16+",
+  "moods": [
+   "hyped",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "Japanese (Hindi dub)",
+  "vibe": "A boy fights demons to save his sister – the animation is ridiculous in the best way.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "attack-on-titan",
+  "name": "Attack on Titan",
+  "kind": "series",
+  "runtime_minutes": 24,
+  "runtime_label": "24 min episodes",
+  "genres": [
+   "anime",
+   "action",
+   "drama"
+  ],
+  "imdb": 9.1,
+  "fans": 95,
+  "age_rating": "18+",
+  "moods": [
+   "mind_blown",
+   "hyped",
+   "scared"
+  ],
+  "pace": "fast",
+  "language": "Japanese",
+  "vibe": "Humanity hides behind walls from giants – then every season flips what you thought you knew.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "your-name",
+  "name": "Your Name",
+  "kind": "movie",
+  "runtime_minutes": 106,
+  "runtime_label": "106 min",
+  "genres": [
+   "anime",
+   "romance",
+   "fantasy"
+  ],
+  "imdb": 8.4,
+  "fans": 94,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "mind_blown",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "Japanese",
+  "vibe": "Two teens randomly swap bodies – then it turns into something way bigger and more emotional.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "parasite",
+  "name": "Parasite",
+  "kind": "movie",
+  "runtime_minutes": 132,
+  "runtime_label": "132 min",
+  "genres": [
+   "thriller",
+   "drama",
+   "comedy"
+  ],
+  "imdb": 8.5,
+  "fans": 90,
+  "age_rating": "18+",
+  "moods": [
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Korean",
+  "vibe": "A poor family sneaks into a rich family's life – darkly funny, then wild.",
+  "section": "anime_kdrama",
+  "section_label": "Anime & K-drama"
+ },
+ {
+  "slug": "spider-man-across-the-spider-verse",
+  "name": "Spider-Man: Across the Spider-Verse",
+  "kind": "movie",
+  "runtime_minutes": 140,
+  "runtime_label": "140 min",
+  "genres": [
+   "animation",
+   "action",
+   "superhero"
+  ],
+  "imdb": 8.5,
+  "fans": 94,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Miles jumps through the multiverse – every world is drawn in a different art style.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "barbie",
+  "name": "Barbie",
+  "kind": "movie",
+  "runtime_minutes": 114,
+  "runtime_label": "114 min",
+  "genres": [
+   "comedy",
+   "fantasy"
+  ],
+  "imdb": 6.8,
+  "fans": 83,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "Barbie leaves Barbieland for the real world – pink, funny and surprisingly deep.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "avatar-the-last-airbender",
+  "name": "Avatar: The Last Airbender",
+  "kind": "series",
+  "runtime_minutes": 23,
+  "runtime_label": "23 min episodes",
+  "genres": [
+   "animation",
+   "adventure",
+   "fantasy",
+   "action"
+  ],
+  "imdb": 9.3,
+  "fans": 98,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "A kid who controls all four elements has to save the world – starts goofy, ends epic.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "gravity-falls",
+  "name": "Gravity Falls",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "animation",
+   "mystery",
+   "comedy"
+  ],
+  "imdb": 8.9,
+  "fans": 97,
+  "age_rating": "7+",
+  "moods": [
+   "laugh",
+   "mind_blown"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "Twins spend summer in a town full of weird secrets – funny with a mystery you'll obsess over.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "stranger-things",
+  "name": "Stranger Things",
+  "kind": "series",
+  "runtime_minutes": 55,
+  "runtime_label": "55 min episodes",
+  "genres": [
+   "sci-fi",
+   "horror",
+   "mystery"
+  ],
+  "imdb": 8.7,
+  "fans": 90,
+  "age_rating": "16+",
+  "moods": [
+   "scared",
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Kids on bikes, a missing friend and a monster from another dimension – 80s vibes, max binge.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "wednesday",
+  "name": "Wednesday",
+  "kind": "series",
+  "runtime_minutes": 50,
+  "runtime_label": "50 min episodes",
+  "genres": [
+   "mystery",
+   "comedy",
+   "fantasy"
+  ],
+  "imdb": 8.0,
+  "fans": 86,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "scared",
+   "hyped"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "Wednesday Addams solves murders at a school for outcasts – deadpan queen energy.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "arcane",
+  "name": "Arcane",
+  "kind": "series",
+  "runtime_minutes": 40,
+  "runtime_label": "40 min episodes",
+  "genres": [
+   "animation",
+   "action",
+   "fantasy",
+   "drama"
+  ],
+  "imdb": 9.0,
+  "fans": 96,
+  "age_rating": "16+",
+  "moods": [
+   "hyped",
+   "mind_blown",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Two sisters on opposite sides of a city war – every frame looks like a painting.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "heartstopper",
+  "name": "Heartstopper",
+  "kind": "series",
+  "runtime_minutes": 30,
+  "runtime_label": "30 min episodes",
+  "genres": [
+   "romance",
+   "drama",
+   "comedy"
+  ],
+  "imdb": 8.6,
+  "fans": 95,
+  "age_rating": "13+",
+  "moods": [
+   "cozy",
+   "romantic"
+  ],
+  "pace": "slow",
+  "language": "English",
+  "vibe": "A shy boy and a rugby player become friends, then more – the softest show on TV.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "never-have-i-ever",
+  "name": "Never Have I Ever",
+  "kind": "series",
+  "runtime_minutes": 28,
+  "runtime_label": "28 min episodes",
+  "genres": [
+   "comedy",
+   "romance",
+   "drama"
+  ],
+  "imdb": 7.8,
+  "fans": 88,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "romantic"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "An Indian-American teen with zero chill tries to fix her love life – hilarious and relatable.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "euphoria",
+  "name": "Euphoria",
+  "kind": "series",
+  "runtime_minutes": 55,
+  "runtime_label": "55 min episodes",
+  "genres": [
+   "drama"
+  ],
+  "imdb": 8.3,
+  "fans": 85,
+  "age_rating": "18+",
+  "moods": [
+   "mind_blown",
+   "cry"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "Raw, glittery and intense look at teens on the edge – strictly 18+.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "one-piece-live-action",
+  "name": "One Piece (live action)",
+  "kind": "series",
+  "runtime_minutes": 60,
+  "runtime_label": "60 min episodes",
+  "genres": [
+   "adventure",
+   "fantasy",
+   "comedy"
+  ],
+  "imdb": 8.3,
+  "fans": 95,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "A rubber-armed pirate kid builds a crew of misfits – fun, colourful, big-hearted.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "interstellar",
+  "name": "Interstellar",
+  "kind": "movie",
+  "runtime_minutes": 169,
+  "runtime_label": "169 min",
+  "genres": [
+   "sci-fi",
+   "drama",
+   "adventure"
+  ],
+  "imdb": 8.7,
+  "fans": 86,
+  "age_rating": "13+",
+  "moods": [
+   "mind_blown",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "English (Hindi dub)",
+  "vibe": "A dad travels through a wormhole to save humanity – space, time and a father-daughter story.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "inception",
+  "name": "Inception",
+  "kind": "movie",
+  "runtime_minutes": 148,
+  "runtime_label": "148 min",
+  "genres": [
+   "sci-fi",
+   "thriller",
+   "action"
+  ],
+  "imdb": 8.8,
+  "fans": 91,
+  "age_rating": "16+",
+  "moods": [
+   "mind_blown",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Thieves who steal ideas from dreams – you'll argue about the ending for days.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "dune-part-two",
+  "name": "Dune: Part Two",
+  "kind": "movie",
+  "runtime_minutes": 166,
+  "runtime_label": "166 min",
+  "genres": [
+   "sci-fi",
+   "action",
+   "adventure"
+  ],
+  "imdb": 8.5,
+  "fans": 95,
+  "age_rating": "16+",
+  "moods": [
+   "mind_blown",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Desert planet, giant sandworms, epic war – watch it on the biggest screen you have.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "spider-man-no-way-home",
+  "name": "Spider-Man: No Way Home",
+  "kind": "movie",
+  "runtime_minutes": 148,
+  "runtime_label": "148 min",
+  "genres": [
+   "superhero",
+   "action",
+   "comedy"
+  ],
+  "imdb": 8.2,
+  "fans": 98,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "laugh",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Peter's identity is exposed and the multiverse cracks open – a giant fan-service party.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "top-gun-maverick",
+  "name": "Top Gun: Maverick",
+  "kind": "movie",
+  "runtime_minutes": 131,
+  "runtime_label": "131 min",
+  "genres": [
+   "action",
+   "drama"
+  ],
+  "imdb": 8.2,
+  "fans": 99,
+  "age_rating": "13+",
+  "moods": [
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "The best fighter pilot trains a new squad for an impossible mission – pure adrenaline.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "wicked",
+  "name": "Wicked",
+  "kind": "movie",
+  "runtime_minutes": 160,
+  "runtime_label": "160 min",
+  "genres": [
+   "music",
+   "fantasy",
+   "drama"
+  ],
+  "imdb": 7.4,
+  "fans": 95,
+  "age_rating": "7+",
+  "moods": [
+   "hyped",
+   "cry",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English (Hindi dub)",
+  "vibe": "The untold friendship of the witches of Oz – the songs and the outfits are unreal.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "little-women",
+  "name": "Little Women",
+  "kind": "movie",
+  "runtime_minutes": 135,
+  "runtime_label": "135 min",
+  "genres": [
+   "drama",
+   "romance"
+  ],
+  "imdb": 7.8,
+  "fans": 92,
+  "age_rating": "All",
+  "moods": [
+   "cozy",
+   "cry",
+   "romantic"
+  ],
+  "pace": "slow",
+  "language": "English",
+  "vibe": "Four sisters growing up, chasing dreams and love – the coziest period drama.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "knives-out",
+  "name": "Knives Out",
+  "kind": "movie",
+  "runtime_minutes": 130,
+  "runtime_label": "130 min",
+  "genres": [
+   "mystery",
+   "comedy",
+   "thriller"
+  ],
+  "imdb": 7.9,
+  "fans": 92,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "A rich author dies and his awful family are all suspects – a twisty, funny whodunnit.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "get-out",
+  "name": "Get Out",
+  "kind": "movie",
+  "runtime_minutes": 104,
+  "runtime_label": "104 min",
+  "genres": [
+   "horror",
+   "thriller",
+   "mystery"
+  ],
+  "imdb": 7.8,
+  "fans": 86,
+  "age_rating": "18+",
+  "moods": [
+   "scared",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "Meeting your partner's parents goes very, very wrong – smart and creepy.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "the-shawshank-redemption",
+  "name": "The Shawshank Redemption",
+  "kind": "movie",
+  "runtime_minutes": 142,
+  "runtime_label": "142 min",
+  "genres": [
+   "drama"
+  ],
+  "imdb": 9.3,
+  "fans": 98,
+  "age_rating": "16+",
+  "moods": [
+   "cry",
+   "mind_blown"
+  ],
+  "pace": "slow",
+  "language": "English",
+  "vibe": "Friendship and hope inside a prison – the highest-rated movie on IMDb for a reason.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "the-dark-knight",
+  "name": "The Dark Knight",
+  "kind": "movie",
+  "runtime_minutes": 152,
+  "runtime_label": "152 min",
+  "genres": [
+   "superhero",
+   "action",
+   "thriller"
+  ],
+  "imdb": 9.0,
+  "fans": 94,
+  "age_rating": "16+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English (Hindi dub)",
+  "vibe": "Batman versus the Joker – the superhero movie that feels like a crime thriller.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "friends",
+  "name": "Friends",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "imdb": 8.9,
+  "fans": 92,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "cozy"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "Six friends, one coffee shop – the comfort rewatch of every generation.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "brooklyn-nine-nine",
+  "name": "Brooklyn Nine-Nine",
+  "kind": "series",
+  "runtime_minutes": 22,
+  "runtime_label": "22 min episodes",
+  "genres": [
+   "comedy"
+  ],
+  "imdb": 8.4,
+  "fans": 93,
+  "age_rating": "13+",
+  "moods": [
+   "laugh",
+   "cozy"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "A goofy detective squad with a deadpan captain – non-stop jokes, 22 minutes each.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "ted-lasso",
+  "name": "Ted Lasso",
+  "kind": "series",
+  "runtime_minutes": 35,
+  "runtime_label": "35 min episodes",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "imdb": 8.8,
+  "fans": 90,
+  "age_rating": "13+",
+  "moods": [
+   "cozy",
+   "laugh",
+   "cry"
+  ],
+  "pace": "medium",
+  "language": "English",
+  "vibe": "An American football coach manages a UK soccer team with pure kindness – instant mood fix.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "breaking-bad",
+  "name": "Breaking Bad",
+  "kind": "series",
+  "runtime_minutes": 47,
+  "runtime_label": "47 min episodes",
+  "genres": [
+   "crime",
+   "drama",
+   "thriller"
+  ],
+  "imdb": 9.5,
+  "fans": 97,
+  "age_rating": "18+",
+  "moods": [
+   "mind_blown",
+   "hyped"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "A chemistry teacher becomes a drug kingpin – one of the highest-rated shows ever.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "money-heist",
+  "name": "Money Heist",
+  "kind": "series",
+  "runtime_minutes": 50,
+  "runtime_label": "50 min episodes",
+  "genres": [
+   "crime",
+   "thriller",
+   "action"
+  ],
+  "imdb": 8.2,
+  "fans": 89,
+  "age_rating": "16+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Spanish (Hindi dub)",
+  "vibe": "Robbers in red suits and Dalí masks pull the biggest heist in Spain – cliffhangers every episode.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "severance",
+  "name": "Severance",
+  "kind": "series",
+  "runtime_minutes": 50,
+  "runtime_label": "50 min episodes",
+  "genres": [
+   "sci-fi",
+   "thriller",
+   "mystery"
+  ],
+  "imdb": 8.7,
+  "fans": 90,
+  "age_rating": "16+",
+  "moods": [
+   "mind_blown",
+   "scared"
+  ],
+  "pace": "slow",
+  "language": "English",
+  "vibe": "Office workers whose work memories are surgically split from home life – deeply weird, deeply good.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "the-bear",
+  "name": "The Bear",
+  "kind": "series",
+  "runtime_minutes": 30,
+  "runtime_label": "30 min episodes",
+  "genres": [
+   "drama",
+   "comedy"
+  ],
+  "imdb": 8.5,
+  "fans": 85,
+  "age_rating": "16+",
+  "moods": [
+   "mind_blown",
+   "cry"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "A fine-dining chef takes over his family's chaotic sandwich shop – stressful in the best way.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "adolescence",
+  "name": "Adolescence",
+  "kind": "series",
+  "runtime_minutes": 60,
+  "runtime_label": "60 min episodes",
+  "genres": [
+   "crime",
+   "drama"
+  ],
+  "imdb": 8.1,
+  "fans": 85,
+  "age_rating": "18+",
+  "moods": [
+   "cry",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "English",
+  "vibe": "Each episode is one unbroken shot about a 13-year-old accused of a crime – powerful and heavy.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "the-summer-i-turned-pretty",
+  "name": "The Summer I Turned Pretty",
+  "kind": "series",
+  "runtime_minutes": 50,
+  "runtime_label": "50 min episodes",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "imdb": 7.2,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "romantic",
+   "cry"
+  ],
+  "pace": "slow",
+  "language": "English",
+  "vibe": "A beach house every summer, two brothers, and one very big love triangle.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ },
+ {
+  "slug": "ne-zha-2",
+  "name": "Ne Zha 2",
+  "kind": "movie",
+  "runtime_minutes": 144,
+  "runtime_label": "144 min",
+  "genres": [
+   "animation",
+   "fantasy",
+   "action"
+  ],
+  "imdb": 8.0,
+  "fans": null,
+  "age_rating": "13+",
+  "moods": [
+   "hyped",
+   "mind_blown"
+  ],
+  "pace": "fast",
+  "language": "Chinese",
+  "vibe": "A rebellious demon-child hero in a huge mythological battle – the biggest animated hit ever at the box office.",
+  "section": "genz",
+  "section_label": "Gen Z & grown-ups"
+ }
+]

@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+<title>Reel · Browse</title></head>
+<body>
+<main class="wrap">
+  <section class="hero" id="hero"><div class="skeleton" style="position:absolute;inset:0;aspect-ratio:auto"></div></section>
+  <div class="toolbar">
+    <div class="search"><span id="searchIco"></span><input class="input" id="q" placeholder="Search titles, genres or languages" autocomplete="off"></div>
+    <div class="seg" id="kind"><button data-kind="" class="on">All</button><button data-kind="movie">Movies</button><button data-kind="series">Series</button></div>
+  </div>
+  <div class="chips moods" id="moods"></div>
+  <div id="rows"><div class="row-scroll"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></div>
+  <footer class="foot">Ratings and fan scores are approximate.</footer>
+</main>
+<script src="/static/js/common.js"></script><script src="/static/js/browse.js"></script>
+</body></html>

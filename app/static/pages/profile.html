@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+<title>Reel · Profile</title></head>
+<body>
+<main class="wrap">
+  <div class="page-head"><div><h1>Profile</h1><p>Riya reads this before she calls, so the picks fit you better.</p></div></div>
+  <div class="profile-grid">
+    <aside class="panel id-card" id="idCard"></aside>
+    <form class="panel" id="profileForm">
+      <h3 style="margin-bottom:18px">Your details</h3>
+      <div class="form-2">
+        <div class="field"><label for="name">Name</label><input class="input" id="name" name="name" required></div>
+        <div class="field"><label for="phone">Phone (Riya calls this)</label><input class="input" id="phone" name="phone" required><div class="hint">10-digit numbers get +91 added.</div></div>
+        <div class="field"><label for="age_group">Age group</label><select class="input" id="age_group" name="age_group"></select></div>
+      </div>
+      <div class="field"><span class="label">Languages you watch in</span><div class="chips" id="langs"></div></div>
+      <div class="field"><span class="label">Favourite genres</span><div class="chips" id="genres"></div></div>
+      <div class="form-2">
+        <div class="field"><label for="loved_titles">Recently loved</label><textarea class="input" id="loved_titles" name="loved_titles" placeholder="e.g. Doraemon, Coco, Arcane"></textarea></div>
+        <div class="field"><label for="disliked_titles">Didn't enjoy</label><textarea class="input" id="disliked_titles" name="disliked_titles" placeholder="e.g. slow horror"></textarea></div>
+      </div>
+      <label class="switch"><span><b>Send my picks on WhatsApp</b><br><span class="dim small">After each call, get the titles Riya suggested.</span></span><input type="checkbox" name="whatsapp_opt_in"></label>
+      <button class="btn btn-primary" id="saveBtn" type="submit">Save changes</button>
+    </form>
+  </div>
+  <section class="panel" style="margin-top:22px"><h3 style="margin-bottom:16px">My list</h3><div id="myList"></div></section>
+  <section class="panel" style="margin-top:22px"><h3 style="margin-bottom:12px">Call history</h3><div id="history"></div></section>
+</main>
+<script src="/static/js/common.js"></script><script src="/static/js/profile.js"></script>
+</body></html>

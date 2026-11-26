@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+<title>Reel · Create account</title></head>
+<body class="auth">
+  <div class="auth-art"><div class="auth-wall" id="wall"></div>
+    <div class="auth-copy"><a class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>Reel</a>
+      <h1>Stop scrolling.<br>Start watching.</h1><p>Browse top-rated movies and series, or let Riya call you and pick the perfect one in two minutes.</p></div></div>
+  <div class="auth-form"><div class="box">
+    <h2>Create your account</h2><p class="sub">Takes 20 seconds. Riya will call the number you give.</p>
+    <div class="err" id="err"></div>
+    <form id="authForm" data-mode="signup"><div class="field"><label for="name">Name</label><input class="input" id="name" name="name" required autocomplete="name"></div>
+<div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email"></div>
+<div class="field"><label for="phone">Phone</label><input class="input" id="phone" name="phone" type="tel" required placeholder="98xxxxxxxx" autocomplete="tel"></div>
+<div class="field"><label for="password">Password</label><input class="input" id="password" name="password" type="password" minlength="6" required autocomplete="new-password"></div>
+      <button class="btn btn-primary" type="submit" style="width:100%;margin-top:6px">Create account</button></form>
+    <p class="muted small" style="text-align:center;margin-top:20px">Already have an account? <a href="/login" style="color:var(--brand-2);font-weight:600">Sign in</a></p>
+  </div></div>
+<script src="/static/js/common.js"></script><script src="/static/js/auth.js"></script>
+</body></html>
